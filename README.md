@@ -5,6 +5,7 @@ Short, practical notes on building with AI, with examples from payments and comp
 <!-- index:start -->
 | Date | Note |
 |---|---|
+| 2026-12-03 | [Use an existing agent as a harness, don't build one](guides/build-on-existing-agent-not-new.md) |
 | 2026-12-01 | [Hide some test cases from your coding agent](guides/hidden-tests-for-coding-agents.md) |
 | 2026-11-27 | [Keep a customer's current facts apart from history](guides/current-facts-vs-history-memory.md) |
 | 2026-11-25 | [Allowlist vs blocklist for what your agent can run](guides/allowlist-vs-blocklist-agent-commands.md) |
