@@ -5,7 +5,6 @@ Short, practical notes on building with AI, with examples from payments and comp
 <!-- index:start -->
 | Date | Note |
 |---|---|
-| 2026-12-11 | [Plant a fake key to catch your AI agent](guides/check-agent-tool-output-for-fake.md) |
 | 2026-12-09 | [Table rows and image captions lose file permissions](guides/access-tag-on-every-rag-piece.md) |
 | 2026-12-07 | [Stop answering every agent question instantly](guides/park-agent-questions-in-decisions-file.md) |
 | 2026-12-03 | [Use an existing agent as a harness, don't build one](guides/build-on-existing-agent-not-new.md) |
