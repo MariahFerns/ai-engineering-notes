@@ -5,6 +5,7 @@ Short, practical notes on building with AI, with examples from payments and comp
 <!-- index:start -->
 | Date | Note |
 |---|---|
+| 2026-12-18 | [Don't trust the bot that sounds sure](guides/show-checker-what-customer-asked.md) |
 | 2026-12-17 | [More AI judges will not catch broken fixes](guides/run-real-tests-not-more-ai.md) |
 | 2026-12-14 | [Never let the AI edit its safety rules](guides/keep-agent-away-from-guard-scripts.md) |
 | 2026-12-11 | [Catch your AI agent with a fake key](guides/lock-agent-session-on-fake-key.md) |
