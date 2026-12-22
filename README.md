@@ -5,6 +5,7 @@ Short, practical notes on building with AI, with examples from payments and comp
 <!-- index:start -->
 | Date | Note |
 |---|---|
+| 2026-12-22 | [Stop the bot when it learns nothing new](guides/stop-agent-when-nothing-new-learned.md) |
 | 2026-12-18 | [Don't trust the bot that sounds sure](guides/show-checker-what-customer-asked.md) |
 | 2026-12-17 | [More AI judges will not catch broken fixes](guides/run-real-tests-not-more-ai.md) |
 | 2026-12-14 | [Never let the AI edit its safety rules](guides/keep-agent-away-from-guard-scripts.md) |
