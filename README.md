@@ -5,6 +5,7 @@ Short, practical notes on building with AI, with examples from payments and comp
 <!-- index:start -->
 | Date | Note |
 |---|---|
+| 2026-12-26 | [AI summaries hide the fraud that sounds calm](guides/calm-sounding-fraud-case-dropped-first.md) |
 | 2026-12-24 | [Don't let a request switch off its own check](guides/never-trust-label-that-skips-check.md) |
 | 2026-12-22 | [Stop the bot when it learns nothing new](guides/stop-agent-when-nothing-new-learned.md) |
 | 2026-12-18 | [Don't trust the bot that sounds sure](guides/show-checker-what-customer-asked.md) |
